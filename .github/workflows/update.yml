@@ -1,0 +1,37 @@
+# Fetches the four WDI series from the World Bank Indicators API (no key) and
+# rebuilds data/*.csv. ICAO's aviation series are updated about once a year and
+# WDI population with each WDI release, so this runs once a month (the 12th, UTC)
+# and commits only when the data changed.
+name: update
+on:
+  schedule:
+    - cron: "17 5 12 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch WDI series
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet -- data/; then
+            echo "WDI data unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ archive/
+          git commit -m "Update air travel data from WDI (last updated $(node -p 'require("./archive/sources.json").files[0].lastupdated'))"
+          git push
