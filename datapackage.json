@@ -1,7 +1,7 @@
 {
   "name": "air-travel",
   "title": "Commercial Air Travel by Country, Annual from 1970",
-  "description": "Commercial air traffic of the airlines registered in each country, annual from 1970 (to 2023 in the November 2026 WDI release): aircraft departures, passengers carried and air freight (million tonne-km), from the International Civil Aviation Organization (ICAO) via the World Bank World Development Indicators (WDI series IS.AIR.DPRT, IS.AIR.PSGR, IS.AIR.GOOD.MT.K1), with WDI midyear population (SP.POP.TOTL) and passengers per resident. One file for 185 economies and one for the world, 7 regions and 4 income groups. Figures count airlines by country of registration, not travel by a country's residents or traffic at its airports.",
+  "description": "Commercial air traffic of the airlines registered in each country, annual from 1970 (to 2023 in the November 2026 WDI release): aircraft departures, passengers carried and air freight (million tonne-km), from the International Civil Aviation Organization (ICAO) via the World Bank World Development Indicators (WDI series IS.AIR.DPRT, IS.AIR.PSGR, IS.AIR.GOOD.MT.K1), with WDI midyear population estimates (SP.POP.TOTL) and passengers per resident. One file for 185 economies and one for the world, 7 regions and 4 income groups. Figures count airlines by country of registration, not travel by a country's residents or traffic at its airports.",
   "status": "monitored",
   "licenses": [
     {
@@ -69,7 +69,7 @@
           {
             "name": "passengers",
             "type": "number",
-            "description": "Air transport, passengers carried (WDI IS.AIR.PSGR): passengers carried by airlines registered in the country, domestic and international, scheduled and non-scheduled, regardless of where they fly or where they live. Each passenger counts once per flight number. Source: ICAO. Empty where WDI has no value."
+            "description": "Air transport, passengers carried (WDI IS.AIR.PSGR): passengers carried by airlines registered in the country, domestic and international, scheduled and non-scheduled, regardless of where they fly or where they live. A passenger is normally counted once per flight number, but a passenger travelling on both domestic and international stages of the same flight is counted in both categories. Source: ICAO. Empty where WDI has no value."
           },
           {
             "name": "freight_million_tonne_km",
@@ -79,7 +79,7 @@
           {
             "name": "population",
             "type": "integer",
-            "description": "Population, total, midyear (WDI SP.POP.TOTL): all residents regardless of legal status or citizenship. Source: UN Population Division and others via WDI."
+            "description": "Population, total (WDI SP.POP.TOTL): midyear estimates counting all residents regardless of legal status or citizenship. Source: UN Population Division and others via WDI."
           },
           {
             "name": "passengers_per_resident",
@@ -124,7 +124,7 @@
           {
             "name": "passengers",
             "type": "number",
-            "description": "Air transport, passengers carried (WDI IS.AIR.PSGR): passengers carried by airlines registered in the country, domestic and international, scheduled and non-scheduled, regardless of where they fly or where they live. Each passenger counts once per flight number. Source: ICAO. Empty where WDI has no value."
+            "description": "Air transport, passengers carried (WDI IS.AIR.PSGR): passengers carried by airlines registered in the country, domestic and international, scheduled and non-scheduled, regardless of where they fly or where they live. A passenger is normally counted once per flight number, but a passenger travelling on both domestic and international stages of the same flight is counted in both categories. Source: ICAO. Empty where WDI has no value."
           },
           {
             "name": "freight_million_tonne_km",
@@ -134,7 +134,7 @@
           {
             "name": "population",
             "type": "integer",
-            "description": "Population, total, midyear (WDI SP.POP.TOTL): all residents regardless of legal status or citizenship. Source: UN Population Division and others via WDI."
+            "description": "Population, total (WDI SP.POP.TOTL): midyear estimates counting all residents regardless of legal status or citizenship. Source: UN Population Division and others via WDI."
           },
           {
             "name": "passengers_per_resident",

@@ -1,10 +1,10 @@
 How much commercial air traffic each country's airlines carry, year by year since 1970: aircraft departures, passengers carried and air freight, from the International Civil Aviation Organization (ICAO) as published in the World Bank's World Development Indicators (WDI), with each country's population and passengers per resident. In 2023 the world's airlines carried 4.27 billion passengers, about 0.53 for every person alive.
 
-**Read this first:** every figure counts the airlines *registered in* a country, wherever they fly. It is not the number of trips a country's residents take, and not the traffic at the country's airports. A passenger on an Irish-registered airline flying from Madrid to Berlin counts for Ireland.
+**Read this first:** the aviation figures count the airlines *registered in* a country, wherever they fly. It is not the number of trips a country's residents take, and not the traffic at the country's airports. A passenger on an Irish-registered airline flying from Madrid to Berlin counts for Ireland.
 
 ## What stands out
 
-In 2023 airlines registered in Ireland carried 192.5 million passengers, the third-largest total of any country after the United States (941.6 million) and China (619.2 million), and ahead of India (180.4 million). That is 36.2 passengers for each of Ireland's 5.3 million residents, 2.55 times the next-highest ratio (Qatar, 14.2). Ireland is home to Ryanair, and the figure shows what this dataset measures: where airlines are registered, not how often people fly.
+In 2023 airlines registered in Ireland carried 192.5 million passengers, the third-largest total among the 149 economies with a published 2023 passenger value after the United States (941.6 million) and China (619.2 million), and ahead of India (180.4 million). That is 36.2 passengers for each of Ireland's 5.3 million residents, 2.55 times the next-highest ratio (Qatar, 14.2). The figure measures passengers carried by airlines registered in Ireland, not trips taken by Ireland's residents.
 
 Worldwide, passengers fell from 4.46 billion in 2019 to 1.77 billion in 2020 and were back to 4.27 billion in 2023, still 4.2% below 2019.
 
@@ -21,19 +21,19 @@ Columns:
 - `country_name`: World Bank name.
 - `year`: calendar year.
 - `departures`: registered carrier departures worldwide (WDI `IS.AIR.DPRT`): domestic takeoffs and takeoffs abroad of air carriers registered in the country. A multi-stop flight makes several departures.
-- `passengers`: passengers carried (WDI `IS.AIR.PSGR`) by airlines registered in the country, domestic and international, scheduled and non-scheduled, "regardless of the origin or destination of the passengers". Each passenger counts once per flight number; someone changing planes on a new flight number counts again, and repeat flyers count every time.
+- `passengers`: passengers carried (WDI `IS.AIR.PSGR`) by airlines registered in the country, domestic and international, scheduled and non-scheduled, "regardless of the origin or destination of the passengers". A passenger is normally counted once per flight number, but a passenger travelling on both domestic and international stages of the same flight is counted in both categories. Transfers to a different flight number and repeat journeys are counted again.
 - `freight_million_tonne_km`: air freight (WDI `IS.AIR.GOOD.MT.K1`): freight, express and diplomatic bags carried on each flight stage, in millions of tonne-kilometres (tonnes times kilometres flown).
-- `population`: midyear population, all residents (WDI `SP.POP.TOTL`).
+- `population`: estimated midyear population, counting all residents regardless of legal status or citizenship (WDI `SP.POP.TOTL`).
 - `passengers_per_resident`: `passengers / population`, rounded to 4 decimals. Calculated for this dataset; a measure of traffic relative to country size, not of how often residents fly.
 
-Coverage: 149 economies have a 2023 passenger figure, 156 have one for 2019 and 114 for 1970. WDI publishes no world, East Asia & Pacific, Europe & Central Asia or upper-middle-income figure for 1972, although most countries have one. World freight starts in 1973. Some country series have long gaps: Norway and Denmark have no passenger figure after 2004 and Sweden none for 2005-2009, so do not read gaps as zero.
+Coverage: 149 economies have a 2023 passenger figure, 156 have one for 2019 and 114 for 1970. WDI publishes no aviation figures for the world, East Asia & Pacific, Europe & Central Asia or upper-middle-income group for 1972, although most countries have one. World freight starts in 1973. Some country series have long gaps: Norway and Denmark have no passenger figure after 2004 and Sweden none for 2005-2009, so do not read gaps as zero.
 
 ## Caveats
 
-- **Registration, not residence or location.** The highest passengers-per-resident ratios in 2023 (Ireland 36.2, Qatar 14.2, Iceland 11.3, the United Arab Emirates 8.7, Singapore 8.0) come from small countries whose airlines carry many passengers who do not live there, on routes that often neither start nor end there. Changes of airline registration, mergers and subsidiaries move traffic between countries without any change in flying.
+- **Registration, not residence or location.** Among economies with both passenger and population values for 2023, the highest passengers-per-resident ratios are Ireland 36.2, Qatar 14.2, Iceland 11.3, the United Arab Emirates 8.7 and Singapore 8.0. These ratios divide registered airlines' passenger totals by resident population; they do not identify passengers' residence or flight routes. Changes in airline registration, mergers and subsidiaries can affect country attribution.
 - **Estimates.** ICAO estimates traffic for carriers that do not report, from earlier reports or published schedules ("ICAO staff estimates"); the WDI aggregates and some country values are therefore not whole numbers.
 - **Comparability.** In WDI's words, "the aggregation of scheduled and non-scheduled services, as well as the treatment of transit and transfer passengers, may differ across countries".
-- **Aggregates.** The world and group rows are WDI's, not sums made here. The world total equals the sum of the country rows in every year except 2010 and 2011, where the country rows add up to about 99.3% of the world passenger figure (96% for freight).
+- **Aggregates.** The world and group rows are WDI's, not sums made here. For years with published world aviation totals, the country rows sum to those totals within rounding, except in 2010 and 2011. In those two years, country rows account for about 99.3% of world passengers and 96% of world freight. Country population totals exclude the 32 economies omitted from the country file and therefore do not equal world population.
 - Departures and passengers do not measure distance flown, seats, load factors or emissions.
 - Values are as published in the WDI update of 11 November 2026; WDI revises past years.
 

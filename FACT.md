@@ -1,8 +1,8 @@
 # Fact check: air-travel
 
-Claim (README "What stands out"): In 2023 airlines registered in Ireland carried 192.5 million passengers, the third-largest total of any country after the United States (941.6 million) and China (619.2 million), ahead of India (180.4 million); 36.2 passengers for each of Ireland's 5.3 million residents, 2.55 times the next-highest ratio (Qatar, 14.2). Worldwide, passengers fell from 4.46 billion in 2019 to 1.77 billion in 2020 and were 4.27 billion in 2023, 4.2% below 2019. The lead paragraph's "about 0.53 for every person alive" is `worldPerResident2023`.
+Claim (README "What stands out"): In 2023 airlines registered in Ireland carried 192.5 million passengers, the third-largest total among the 149 economies with a published 2023 passenger value after the United States (941.6 million) and China (619.2 million), ahead of India (180.4 million); 36.2 passengers for each of Ireland's 5.3 million residents, 2.55 times the next-highest ratio (Qatar, 14.2). Worldwide, passengers fell from 4.46 billion in 2019 to 1.77 billion in 2020 and were 4.27 billion in 2023, 4.2% below 2019. The lead paragraph's "about 0.53 for every person alive" is `worldPerResident2023`.
 
-"Third-largest of any country" is among the 149 economies with a 2023 value. The largest economies without a 2023 value last reported far less (Norway 12.3 million in 2004, Denmark 6.4 million in 2004), so the rank does not depend on the gaps; check with the second command.
+The ranking covers only the 149 economies with a published 2023 passenger value. Norway last reported 12.3 million passengers in 2004 and Denmark 6.4 million in 2004; these historical observations do not establish their 2023 totals or an unconditional world ranking.
 
 Recompute (run in the dataset root; the CSV parser handles quoted names such as "Korea, Rep."):
 
@@ -51,4 +51,4 @@ Largest last-reported passenger totals of economies with no 2023 value:
 python3 -c "import csv;R=list(csv.DictReader(open('data/air-travel-by-country.csv')));L={};[L.__setitem__(r['country_code'],(r['year'],float(r['passengers']),r['country_name'])) for r in R if r['passengers']];print(sorted([v for v in L.values() if v[0]!='2023'],key=lambda v:-v[1])[:3])"
 ```
 
-Things to check: Ireland 2023 (192,528,432) and the world figures against https://data.worldbank.org/indicator/IS.AIR.PSGR and the archived `archive/wdi-IS.AIR.PSGR.json`; that `passengers_per_resident` is passengers / population rounded to 4 decimals; that 1972 world values are empty, not zero; the licence fields in `archive/wdi-*-metadata.json`. Fact-check from the archived responses rather than re-fetching.
+Things to check: Ireland 2023 (192,528,432) and the world figures against https://data.worldbank.org/indicator/IS.AIR.PSGR and the archived `archive/wdi-IS.AIR.PSGR.json`; that `passengers_per_resident` is passengers / population rounded to 4 decimals; that 1972 world aviation values are empty, not zero; population is present; the licence fields in `archive/wdi-*-metadata.json`. Fact-check from the archived responses rather than re-fetching.
