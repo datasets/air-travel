@@ -1,7 +1,7 @@
 {
   "name": "air-travel",
-  "title": "Commercial Air Travel by Country, Annual from 1970",
-  "description": "Commercial air traffic of the airlines registered in each country, annual from 1970 (to 2023 in the November 2026 WDI release): aircraft departures, passengers carried and air freight (million tonne-km), from the International Civil Aviation Organization (ICAO) via the World Bank World Development Indicators (WDI series IS.AIR.DPRT, IS.AIR.PSGR, IS.AIR.GOOD.MT.K1), with WDI midyear population estimates (SP.POP.TOTL) and passengers per resident. One file for 185 economies and one for the world, 7 regions and 4 income groups. Figures count airlines by country of registration, not travel by a country's residents or traffic at its airports.",
+  "title": "Air Travel by Country",
+  "description": "The world's airlines carried 4.3 billion passengers in 2023, 14 times as many as in 1970 and almost back to the 2019 peak after Covid cut traffic by 60%. Flights, passengers and air freight for the airlines registered in 185 countries each year since 1970, from ICAO via the World Bank.",
   "status": "monitored",
   "licenses": [
     {
@@ -152,7 +152,7 @@
   "views": [
     {
       "name": "world-passengers",
-      "title": "Passengers carried by the world's airlines, annual from 1970",
+      "title": "Air travel has grown 14-fold since 1970 and has almost recovered from Covid",
       "resources": [
         "air-travel-world-and-regions"
       ],
@@ -171,9 +171,7 @@
         ],
         "mark": {
           "type": "line",
-          "point": {
-            "size": 14
-          }
+          "color": "#111827"
         },
         "encoding": {
           "x": {
@@ -181,21 +179,24 @@
             "type": "quantitative",
             "axis": {
               "title": null,
-              "format": "d"
+              "format": "d",
+              "tickCount": 8,
+              "grid": false
             }
           },
           "y": {
             "field": "billions",
             "type": "quantitative",
             "axis": {
-              "title": "Passengers carried, billions"
+              "title": "Passengers (billions)"
             }
           },
           "tooltip": [
             {
               "field": "year",
               "type": "quantitative",
-              "format": "d"
+              "format": "d",
+              "title": "Year"
             },
             {
               "field": "billions",
@@ -205,7 +206,8 @@
             }
           ]
         }
-      }
+      },
+      "description": "Passengers carried by the world's airlines each year, in billions."
     }
   ]
 }
