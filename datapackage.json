@@ -1,7 +1,7 @@
 {
   "name": "air-travel",
   "title": "Air Travel by Country",
-  "description": "The world's airlines carried 4.3 billion passengers in 2023, 14 times as many as in 1970 and almost back to the 2019 peak after Covid cut traffic by 60%. Flights, passengers and air freight for the airlines registered in 185 countries each year since 1970, from ICAO via the World Bank.",
+  "description": "The world's airlines carried 4.3 billion passengers in 2023, 14 times as many as in 1970 and close to the 2019 peak, which was passed in 2024. Flights, passengers and air freight for the airlines registered in 185 countries each year since 1970, from ICAO via the World Bank.",
   "status": "monitored",
   "licenses": [
     {
@@ -152,7 +152,7 @@
   "views": [
     {
       "name": "world-passengers",
-      "title": "Air travel has grown 14-fold since 1970 and has almost recovered from Covid",
+      "title": "Air travel has grown 14-fold since 1970 and had almost recovered from Covid by 2023",
       "resources": [
         "air-travel-world-and-regions"
       ],
