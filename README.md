@@ -39,7 +39,7 @@ Coverage: 149 economies have a 2023 passenger figure, 156 have one for 2019 and 
 
 ## Source and licence
 
-World Bank, World Development Indicators, retrieved 2026-11-29 through the World Bank Indicators API v2 (https://api.worldbank.org/v2/, no key), WDI last updated 2026-11-11:
+World Bank, World Development Indicators, retrieved 2026-11-29 through the World Bank Indicators API v2 (no key; for example https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR?format=json), WDI last updated 2026-11-11:
 
 - Air transport, registered carrier departures worldwide (IS.AIR.DPRT): https://data.worldbank.org/indicator/IS.AIR.DPRT
 - Air transport, passengers carried (IS.AIR.PSGR): https://data.worldbank.org/indicator/IS.AIR.PSGR

@@ -29,7 +29,7 @@
     },
     {
       "title": "World Bank Indicators API v2 (how the data were retrieved; no key)",
-      "path": "https://api.worldbank.org/v2/"
+      "path": "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR?format=json"
     }
   ],
   "upkeep": {
